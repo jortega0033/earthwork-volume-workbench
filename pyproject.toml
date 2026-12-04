@@ -1,0 +1,7 @@
+[project]
+name = "earthwork-volume-workbench"
+description = "Construction earthwork volume comparison"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
